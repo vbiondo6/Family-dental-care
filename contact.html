@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us — Family Dental Care | Long Beach, CA</title>
+  <meta name="description" content="Book an appointment with Dr. Firoz Hakakha, DDS in Long Beach, CA. Call us or fill out our contact form.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="images/logo.webp" type="image/webp">
+</head>
+<body>
+
+<!-- Navigation -->
+<nav class="nav" id="nav">
+  <a href="index.html" class="nav__logo">
+    <img src="images/logo.webp" alt="Family Dental Care logo">
+    <div>
+      <span class="nav__logo-text">Family Dental Care</span>
+      <span class="nav__logo-sub">Long Beach, CA</span>
+    </div>
+  </a>
+  <ul class="nav__links" id="navLinks">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="contact.html" class="active">Contact</a></li>
+    <li><a href="contact.html" class="nav__cta">Book a Visit</a></li>
+  </ul>
+  <button class="nav__hamburger" id="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- Page Hero -->
+<section class="page-hero section--sand">
+  <div class="blob blob--ocean" style="width:300px;height:300px;bottom:-50px;left:-60px;"></div>
+  <p class="section__eyebrow reveal">Let's connect</p>
+  <h1 class="page-hero__title reveal">Contact Us</h1>
+  <p class="page-hero__subtitle reveal">New patients are always welcome. Reach out to schedule your visit or ask us anything at all.</p>
+</section>
+
+<!-- Contact Section -->
+<section class="section section--white">
+  <div class="contact-layout">
+    <!-- Form -->
+    <div class="reveal">
+      <p class="section__eyebrow">Send a message</p>
+      <h2 class="section__title">Request an Appointment</h2>
+      <p class="section__subtitle mb-3">Fill out the form below and we'll get back to you promptly to confirm your visit.</p>
+
+      <form id="contactForm" onsubmit="return handleSubmit(event)">
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;">
+          <div class="form-group">
+            <label for="firstName">First Name</label>
+            <input type="text" id="firstName" name="firstName" required placeholder="Jane">
+          </div>
+          <div class="form-group">
+            <label for="lastName">Last Name</label>
+            <input type="text" id="lastName" name="lastName" required placeholder="Smith">
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required placeholder="jane@example.com">
+        </div>
+        <div class="form-group">
+          <label for="phone">Phone</label>
+          <input type="tel" id="phone" name="phone" placeholder="(562) 000-0000">
+        </div>
+        <div class="form-group">
+          <label for="service">What can we help with?</label>
+          <select id="service" name="service">
+            <option value="">Select a service...</option>
+            <option>New Patient Exam</option>
+            <option>Cleaning &amp; Checkup</option>
+            <option>Cosmetic Consultation</option>
+            <option>Toothache / Emergency</option>
+            <option>Second Opinion</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="message">Message (optional)</label>
+          <textarea id="message" name="message" placeholder="Tell us a bit about what you need, preferred days/times, or any questions you have..."></textarea>
+        </div>
+        <button type="submit" class="btn btn--primary" style="width:100%;justify-content:center;">Send Request</button>
+      </form>
+    </div>
+
+    <!-- Info -->
+    <div class="reveal reveal-delay-2">
+      <div class="contact-info">
+        <div>
+          <p class="section__eyebrow">Get in touch</p>
+          <h2 class="section__title" style="font-size:1.6rem;">Office Information</h2>
+        </div>
+
+        <div class="contact-info__item">
+          <div class="contact-info__icon">&#9742;</div>
+          <div>
+            <p class="contact-info__label">Phone</p>
+            <p class="contact-info__value"><a href="tel:+15622185555">(562) 218-5555</a></p>
+          </div>
+        </div>
+
+        <div class="contact-info__item">
+          <div class="contact-info__icon">&#9993;</div>
+          <div>
+            <p class="contact-info__label">Email</p>
+            <p class="contact-info__value"><a href="mailto:familydental1327@yahoo.com">familydental1327@yahoo.com</a></p>
+          </div>
+        </div>
+
+        <div class="contact-info__item">
+          <div class="contact-info__icon">&#9978;</div>
+          <div>
+            <p class="contact-info__label">Address</p>
+            <p class="contact-info__value">1335 Long Beach Blvd, Long Beach, CA 90813</p>
+          </div>
+        </div>
+
+        <div class="contact-info__item">
+          <div class="contact-info__icon">&#9200;</div>
+          <div>
+            <p class="contact-info__label">Office Hours</p>
+            <p class="contact-info__value">
+              Monday &ndash; Thursday: 9:00 AM &ndash; 6:00 PM<br>
+              Friday: 9:00 AM &ndash; 6:00 PM<br>
+              Saturday &ndash; Sunday: Closed
+            </p>
+          </div>
+        </div>
+
+        <div style="background:var(--ocean-pale);border-radius:20px;padding:2rem;margin-top:1rem;">
+          <p style="font-family:var(--hand);font-size:1.2rem;color:var(--ocean);margin-bottom:0.5rem;">Emergency?</p>
+          <p style="font-size:0.9rem;color:var(--text-light);font-weight:300;line-height:1.7;">
+            If you're experiencing a dental emergency during office hours, call us immediately and we will do our best to see you the same day. For after-hours emergencies, please call and follow the prompts for urgent care instructions.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Map -->
+<section class="section section--sand" style="padding-top:0;">
+  <div class="reveal">
+    <div class="text-center mb-3">
+      <p class="section__eyebrow">Find us</p>
+      <h2 class="section__title">Our Location in Long Beach</h2>
+    </div>
+    <div class="map-frame">
+      <iframe
+        title="Family Dental Care location"
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d106091.29043692504!2d-118.25508868261718!3d33.80091847498529!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80dd313b68a738f3%3A0x5cc469e04b7ba6!2sLong%20Beach%2C%20CA!5e0!3m2!1sen!2sus!4v1700000000000!5m2!1sen!2sus"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="section section--white">
+  <div class="cta-banner reveal">
+    <h2 class="cta-banner__title">Prefer to call?</h2>
+    <p class="cta-banner__text">We're happy to help over the phone. Our friendly team is ready to answer questions and schedule your visit.</p>
+    <a href="tel:+15622185555" class="btn btn--warm">Call (562) 218-5555</a>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="footer__grid">
+    <div class="footer__brand">
+      <p class="footer__brand-name">Family Dental Care</p>
+      <p class="footer__brand-text">Providing gentle, comprehensive dental care to Long Beach families. Dr. Firoz Hakakha, DDS.</p>
+    </div>
+    <div>
+      <p class="footer__heading">Navigate</p>
+      <ul class="footer__list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="footer__heading">Services</p>
+      <ul class="footer__list">
+        <li><a href="services.html">Cleanings &amp; Exams</a></li>
+        <li><a href="services.html">Cosmetic Dentistry</a></li>
+        <li><a href="services.html">Restorative Care</a></li>
+        <li><a href="services.html">Emergency Dental</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="footer__heading">Contact</p>
+      <ul class="footer__list">
+        <li><a href="tel:+15622185555">(562) 218-5555</a></li>
+        <li><a href="mailto:familydental1327@yahoo.com">familydental1327@yahoo.com</a></li>
+        <li>1335 Long Beach Blvd, Long Beach, CA 90813</li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer__bottom">
+    <span>&copy; 2026 Family Dental Care. All rights reserved.</span>
+    <span>Firoz Hakakha, D.D.S.</span>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+<script>
+function handleSubmit(e) {
+  e.preventDefault();
+  const form = e.target;
+  const btn = form.querySelector('button[type="submit"]');
+  btn.textContent = 'Sent! We\'ll be in touch.';
+  btn.style.background = '#8b7355';
+  btn.disabled = true;
+  setTimeout(() => {
+    btn.textContent = 'Send Request';
+    btn.style.background = '';
+    btn.disabled = false;
+    form.reset();
+  }, 4000);
+  return false;
+}
+</script>
+</body>
+</html>
